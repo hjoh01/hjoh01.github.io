@@ -3,9 +3,11 @@
 # Newest first. `content` is rendered as HTML.
 main:
 
-  # Held back on purpose. The offer was accepted in Aug. 2026 and starts in
-  # Apr. 2027, but announcing it this early narrows the interesting offers
-  # that might still come in. Uncomment when ready to announce.
+  # Held back on purpose, and still held back as of Dec. 2026 by the user's
+  # decision. Note the reason has changed: the Stanford profile at
+  # profiles.stanford.edu/hyunjic-oh is public and already names the role,
+  # the Shen Lab and the April 2027 start, so this is no longer secret --
+  # it is simply not announced here. Uncomment when the user says to.
   # - date: Oct. 2026
   #   content: I will join the <strong>Department of Pathology, Stanford University</strong> as a postdoctoral researcher in April 2027.
 

@@ -45,22 +45,29 @@ same edit, and say which CV section.** Do not assume it was handled elsewhere.
 News that is not about a paper — starting a job, finishing a visiting
 position, a talk — usually maps to **Experience** rather than Publications.
 
-Updating the CV is manual, because Overleaf's Git integration is paid on this
-account: edit and compile in Overleaf, download the PDF, replace the file in
-`assets/files/`, point `cv_link` at the new filename, push. A local copy of
-the LaTeX source may sit in `Desktop\Academic_CV___Hyunjic_Oh\` — it is not
-authoritative, Overleaf is. Re-download before editing it locally.
+The PDF is built by CI, not replaced by hand. The LaTeX source lives in the
+private repo `hjoh01/academic-cv`, which syncs with the Overleaf project; a
+push to its `main` compiles `main.tex` and commits the result here as
+`assets/files/CV_HyunjicOh.pdf`. The filename is fixed, so **do not rename the
+PDF or touch `cv_link`** — a dated filename would break the CI publish and
+every link already shared.
+
+To change the CV, edit `main.tex` in `hjoh01/academic-cv` (or in Overleaf, then
+push to GitHub from its project menu) and let CI publish. Editing the PDF in
+`assets/files/` directly is pointless: the next CV build overwrites it.
 
 ## Scheduled changes
 
 Raise these with the user when the date has passed, even if they ask about
 something else.
 
-- **Apr. 2027** — the Stanford postdoc starts (Department of Pathology; offer
-  accepted Aug. 2026). It is **not announced on the site**: the entry sits
-  commented out at the top of `_data/news.yml`, held back so an early
-  announcement does not narrow the offers that might still come in. When the
-  user decides to announce, uncomment it. At the move itself, put it in the
+- **Apr. 2027** — the Stanford postdoc starts (Postdoctoral Scholar, Department
+  of Pathology, Shen Lab; faculty sponsor Jeanne Shen; offer accepted Aug.
+  2026). It is **not announced on the site**, by the user's decision,
+  re-confirmed Dec. 2026: the entry sits commented out at the top of
+  `_data/news.yml`. This is a presentation choice, not a confidentiality one —
+  the public Stanford profile at profiles.stanford.edu/hyunjic-oh already states
+  all of it. Uncomment when the user says to.
   Education & Experience list in `index.md`, update `position` and
   `affiliation` in `_config.yml` (currently VIENCE Inc.), and add it to
   Experience on the CV.
